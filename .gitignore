@@ -1,0 +1,5 @@
+.env
+f1_database.db
+
+.env
+*.db
